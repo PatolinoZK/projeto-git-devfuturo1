@@ -1,1 +1,2 @@
 Sistema de gestão da DevFuturo Tecnologia para controle de versões.
+Sistema para gerenciamento de projetos DevFuturo
